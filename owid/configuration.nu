@@ -1,7 +1,7 @@
-const datasetteUrlChoices = ["https://datasette-public.owid.io/"]
+const datasetteUrlChoices = ["http://analytics.owid.io/"]
 
 const default = {
-    datasetteUrl: "https://datasette-public.owid.io/"
+    datasetteUrl: "http://analytics.owid.io/"
     apiUrl: "https://api.ourworldindata.org/v1/indicators/"
     cfUserId: null
     siteUrl: "https://ourworldindata.org/"
